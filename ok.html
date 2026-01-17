@@ -1,0 +1,262 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MICRO-NOTIFY - Home</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="ok.css">
+    <link rel="icon" href="./micro.png">
+</head>
+
+<body>
+     <header>
+        <nav id="nav">
+            <p data-en="MICRO-NOTIFY" data-ne="माइक्रो-नोटिफाइ">MICRO-NOTIFY</p>
+            <ul id="navul">
+                <li><a href="./ok.html" data-en="Home" data-ne="गृहपृष्ठ">Home</a></li>
+                <li><a href="#" class="open-login" data-en="Report/See Issue"
+                        data-ne="रिपोर्ट / मुद्दा हेर्नुहोस्">Report/See Issue</a></li>
+                <!-- <button id="convert">en<i class="fa-solid fa-arrow-right-arrow-left" ></i>np</button> -->
+                <li>
+                    <div class="lang-toggle" onclick="toggleLanguage()">
+                        <span id="lang-chan">🇳🇵 नेपाली</span>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-page">
+        <!-- Hero Section -->
+        <div class="welcome-part">
+            <div class="welcome-text">
+                <h1 class="welcome">Welcome to <span class="gradient-text">MICRO-NOTIFY</span></h1>
+                <p class="Understand">Understand reason behind everyday disruptions in your community</p>
+                <div class="welcome-button">
+                    <button class="btn btn-primary open-login">Get Started!</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works">
+            <div class="container">
+                <h2 class="section-title">How It Works</h2>
+                <div class="steps-grid">
+                    <div class="steps-card">
+                        <div class="steps-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>See Updates</h3>
+                        <p>Check real-time notifications about power cuts, water issues, and traffic problems in your
+                            area</p>
+                    </div>
+                    <div class="steps-card">
+                        <div class="steps-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Know the Reason</h3>
+                        <p>Understand why disruptions are happening instead of calling around for information</p>
+                    </div>
+                    <div class="steps-card">
+                        <div class="steps-icon">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3>Report Issues</h3>
+                        <p>Spotted a problem? Let others know! Report road blocks, accidents, or any disruptions you see
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Stay Updated About</h2>
+                <div class="categories-grid">
+                    <div class="category-item">
+                        <i class="fas fa-bolt"></i>
+                        <p>Electricity</p>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-droplet"></i>
+                        <p>Water Supply</p>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-traffic-light"></i>
+                        <p>Traffic</p>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-road"></i>
+                        <p>Roads</p>
+                    </div>
+                    <div class="category-item">
+                        <i class="fas fa-wrench"></i>
+                        <p>Maintenance</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Recent Updates Section -->
+        <section class="recent-updates">
+            <div class="container">
+                <h2 class="section-title">Recent Updates</h2>
+                <div class="updates-container">
+                    <div class="update-card">
+                        <div class="update-icon electricity">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="update-content">
+                            <h3>Power Cut in Butwal Area 5</h3>
+                            <p>Scheduled maintenance work from 10 AM to 2 PM. Power will be restored soon.</p>
+                            <span class="update-time"><i class="fas fa-clock"></i> 2 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="update-card">
+                        <div class="update-icon traffic">
+                            <i class="fas fa-traffic-light"></i>
+                        </div>
+                        <div class="update-content">
+                            <h3>Traffic Jam on Butwal-Dang Highway</h3>
+                            <p>Tree fall blocking the road near Milestone 15. Clearing in progress.</p>
+                            <span class="update-time"><i class="fas fa-clock"></i> 45 minutes ago</span>
+                        </div>
+                    </div>
+                    <div class="update-card">
+                        <div class="update-icon water">
+                            <i class="fas fa-droplet"></i>
+                        </div>
+                        <div class="update-content">
+                            <h3>Water Supply Disruption</h3>
+                            <p>Pipeline repair work in Traffic Chowk area. Water supply will resume by evening.</p>
+                            <span class="update-time"><i class="fas fa-clock"></i> 5 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="login-container">
+                <div class="login-header">
+                    <i class="fas fa-user-circle"></i>
+                    <h2 id="modal-title">Welcome Back</h2>
+                    <p id="modal-subtitle">Login to stay updated</p>
+                </div>
+                <form id="loginForm">
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" id="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" id="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="login-btn" id="submit-btn">Login</button>
+                    <div class="login-footer">
+                        <a href="#">Forgot Password?</a>
+                        <span>|</span>
+                        <a href="#" id="toggle-mode">Create Account</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MICRO-NOTIFY. All rights reserved.</p>
+        </div>
+    </footer>
+   <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-app.js";
+        import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/12.7.0/firebase-auth.js";
+
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
+
+
+
+        const btn = document.querySelector(".login-btn")
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyAsNmrs6VqDxzWavBHKfyfJh4gi98jA1k0",
+            authDomain: "fir-threefold.firebaseapp.com",
+            databaseURL: "https://fir-threefold-default-rtdb.asia-southeast1.firebasedatabase.app",
+            projectId: "fir-threefold",
+            storageBucket: "fir-threefold.firebasestorage.app",
+            messagingSenderId: "669642264710",
+            appId: "1:669642264710:web:6164c529bc0120ec628107"
+        };
+console.log("Firebase Config:");
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+
+        console.log("Firebase Auth initialized:", auth);
+        btn.addEventListener("click", function (event) {
+            event.preventDefault();
+            const email = document.getElementById("email").value;
+            const password = document.getElementById("password").value;
+
+console.log("Email:", email);
+            if (email && password) {
+                if (isLoginMode) {
+                    // LOGIN existing user
+                    signInWithEmailAndPassword(auth, email, password)
+                        .then((userCredential) => {
+                            console.log("Login successful!");
+                            window.location.href = 'index.html';
+                        })
+                        .catch((error) => {
+                            console.error("Login error:", error);
+                            alert('Login failed: ' + error.message);
+                        });
+                } else {
+                    // SIGNUP new user
+                    createUserWithEmailAndPassword(auth, email, password)
+                        .then((userCredential) => {
+                            console.log("Account created successfully!");
+                            window.location.href = 'index.html';
+                        })
+                        .catch((error) => {
+                            alert('Signup failed: ' + error.message);
+                        });
+                }
+            }
+        });
+
+    </script>
+    <script>
+    let currentLang = 'en';
+
+    // function toggleLanguage() {
+    //     currentLang = currentLang === 'en' ? 'ne' : 'en';
+
+    //     document.getElementById('lang-chan').textContent =
+    //         currentLang === 'en' ? '🇳🇵 नेपाली' : '🇬🇧 English';
+
+    //     document.querySelectorAll('[data-en]').forEach(el => {
+    //         const text = el.getAttribute('data-' + currentLang);
+    //         if (!text) return;
+    //         el.textContent = text;
+    //     });
+    // }
+</script>
+    <script src="./ok.js"></script>
+    
+</body>
+
+</html>

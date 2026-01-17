@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MICRO-NOTIFY</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./micro.png">
+   
+</head>
+<body>
+
+    <header>
+        <nav id="nav">
+            <p>MICRO-NOTIFY</p>
+            <ul id="navul">
+                <li><a href="./ok.html" data-en="Home" data-ne="गृहपृष्ठ">Home</a></li>
+                <li><a href="./index.html" class="open-login" data-en="Report/See Issue"
+                        data-ne="रिपोर्ट / मुद्दा हेर्नुहोस्">Report/See Issue</a></li>
+                <!-- <button id="convert">en<i class="fa-solid fa-arrow-right-arrow-left" ></i>np</button> -->
+                <li>
+                    <div class="lang-chan" onclick="toggleLanguage()">
+                        <span id="langText">🇳🇵 नेपाली</span>
+                    </div>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+        <div class="main-content">
+            <aside class="filter-panel">
+                <div class="filter-section">
+                    <h3>Your Location</h3>
+                    <input type="text" class="location-input" id="locationInput" placeholder="Enter your area...">
+                </div>
+
+                <div class="filter-section">
+                    <h3>Issue Type</h3>
+                    <div class="issue-tags">
+                        <div class="issue-tag active" data-issue="all">All</div>
+                        <div class="issue-tag" data-issue="power">Power Cut</div>
+                        <div class="issue-tag" data-issue="internet">Internet</div>
+                        <div class="issue-tag" data-issue="water">Water</div>
+                        <div class="issue-tag" data-issue="traffic">Traffic</div>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="explanations-panel">
+                <div class="panel-header" >
+                    <h2>Recent Explanations</h2>
+                    <button class="add-btn" onclick="openModal()">+ Add Explanation</button>
+                </div>
+
+                <div id="explanationsList">
+                    <!-- Explanations will be inserted here -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <div class="modal" id="addModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Share an Explanation</h2>
+            </div>
+            <form id="explanationForm">
+                <div class="form-group">
+                    <label for="modalName">Your Name (Optional)</label>
+                    <input type="text" id="modalName" placeholder="Enter your name (leave blank for Anonymous)">
+                </div>
+
+                <div class="form-group">
+                    <label for="modalImage">Upload Image (Required) *</label>
+                    <input type="file" id="modalImage" accept="image/*" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="modalLocation">Location</label>
+                    <input type="text" id="modalLocation" placeholder="e.g., Downtown, Sector 5" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="modalIssue">Issue Type</label>
+                    <select id="modalIssue" required>
+                        <option value="">Select issue type</option>
+                        <option value="power">Power Cut</option>
+                        <option value="internet">Internet</option>
+                        <option value="water">Water</option>
+                        <option value="traffic">Traffic</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="modalExplanation">Explanation (Why is this happening?)</label>
+                    <textarea id="modalExplanation" placeholder="Keep it short and clear..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label style="display: flex; align-items: center; gap: 8px; cursor: pointer;">
+                        <input type="checkbox" id="isAuthorizedCheck" style="width: auto; cursor: pointer;">
+                        I am an authorized official
+                    </label>
+                </div>
+
+                <div id="authFields" style="display: none;">
+                    <div class="form-group">
+                        <label for="modalOrganization">Organization</label>
+                        <select id="modalOrganization">
+                            <option value="">Select your organization</option>
+                            <option value="Nepal Electricity Authority">Nepal Electricity Authority (NEA)</option>
+                            <option value="Traffic Police">Traffic Police</option>
+                            <option value="Kathmandu Upatyaka Khanepani Limited">Kathmandu Upatyaka Khanepani (Water)</option>
+                            <option value="Internet Service Provider">Internet Service Provider</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="modalAuthCode">Authorization Code</label>
+                        <input type="password" id="modalAuthCode" placeholder="Enter your authorization code">
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 MICRO-NOTIFY. All rights reserved.</p>
+        </div>
+    </footer>
+<script src="./script.js"></script>
+
+</body>
+</html>
